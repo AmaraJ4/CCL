@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Trip Down Memory Lane</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- The particles are drawn on a canvas that p5.js adds here -->
+
+  <section id="opening" class="screen show">
+    <button class="line" data-go="intro">Some moments pass, some stay with us</button>
+    <p class="hint">click the line to begin</p>
+  </section>
+
+  <section id="intro" class="screen">
+    <h2>Instructions</h2>
+    <p>Rest your cursor on a cluster to open the memory inside.<br>
+       Click anywhere to let it fade.<br>
+       Turn your sound on.</p>
+    <button data-go="explore">Let’s take a trip down memory lane</button>
+  </section>
+
+  <div id="hud">
+    <span id="count"></span>
+    <button id="done" hidden>Done</button>
+  </div>
+
+  <div id="card" role="dialog" aria-modal="true" aria-labelledby="title">
+    <div class="inner">
+      <img id="picture" alt="">
+      <h3 id="title"></h3>
+      <p id="description"></p>
+      <small>click anywhere to close</small>
+    </div>
+  </div>
+
+  <section id="ending" class="screen">
+    <p class="line">Time moves forward, but memories allow us to visit moments that are gone.</p>
+    <button id="restart">Start over</button>
+  </section>
+
+  <script src="p5.min.js"></script>
+  <script src="memories.js"></script>
+  <script src="sketch.js"></script>
+</body>
+</html>
